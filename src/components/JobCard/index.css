@@ -1,0 +1,205 @@
+@media screen and (max-width: 768px) {
+  .job-card-container {
+    background-color: #2c364c;
+    padding: 20px;
+    width: 98%;
+    border-radius: 5px;
+    margin: 10px;
+  }
+
+  .job-card-desktop-view {
+    display: none;
+  }
+
+  .logo-and-title-container {
+    display: flex;
+    align-items: center;
+    height: 50px;
+  }
+
+  .company-logo {
+    height: 45px;
+    width: 43px;
+    margin-right: 10px;
+    margin-bottom: 0px;
+  }
+
+  .title {
+    font-size: 13px;
+    color: white;
+    font-weight: 500;
+    margin-bottom: 10px;
+    margin-top: 5px;
+  }
+
+  .title-and-rating-container {
+    height: 50px;
+  }
+
+  .rating-icon-and-rating-container {
+    display: flex;
+    align-items: center;
+    margin-top: 0px;
+    margin-bottom: 30px;
+  }
+
+  .rating-star-icon {
+    color: gold;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    margin-right: 10px;
+  }
+
+  .rating {
+    color: white;
+    font-size: 12px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+  }
+
+  .location-emp-type-and-package-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .location-container {
+    display: flex;
+    align-items: center;
+  }
+
+  .location-icon {
+    color: white;
+    font-size: 15px;
+    margin-right: 5px;
+  }
+
+  .location-text {
+    color: white;
+    font-size: 10px;
+  }
+
+  .description-title {
+    color: white;
+    font-size: 13px;
+    font-weight: 500;
+  }
+
+  .description-text {
+    color: white;
+    font-size: 10px;
+    font-weight: 500;
+    line-height: 2;
+  }
+
+  .link-item {
+    text-decoration: none;
+  }
+}
+
+@media screen and (min-width: 768px) {
+  .job-card-container {
+    background-color: #2c364c;
+    padding-top: 20px;
+    width: 98%;
+    border-radius: 5px;
+    padding: 20px;
+    margin: 20px;
+
+    /*border: 2px solid red; */
+  }
+
+  .job-card-mobile-view {
+    display: none;
+  }
+
+  .job-card-desktop-view {
+    width: 100%;
+  }
+
+  .logo-and-title-container {
+    display: flex;
+    align-items: center;
+    height: 50px;
+  }
+
+  .company-logo {
+    height: 65px;
+    width: 63px;
+    margin-right: 10px;
+    margin-bottom: 0px;
+  }
+
+  .title {
+    font-size: 20px;
+    color: white;
+    font-weight: 500;
+    margin-bottom: 10px;
+    margin-top: 5px;
+  }
+
+  .title-and-rating-container {
+    height: 50px;
+  }
+
+  .rating-icon-and-rating-container {
+    display: flex;
+    align-items: center;
+    margin-top: 0px;
+    margin-bottom: 30px;
+  }
+
+  .rating-star-icon {
+    color: gold;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    margin-right: 10px;
+  }
+
+  .rating {
+    color: white;
+    font-size: 17px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+  }
+
+  .location-emp-type-and-package-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .location-container {
+    display: flex;
+    align-items: center;
+  }
+
+  .location-icon {
+    color: white;
+    font-size: 17px;
+    margin-right: 5px;
+  }
+
+  .location-text {
+    color: white;
+    font-size: 17px;
+  }
+
+  .description-title {
+    color: white;
+    font-size: 20px;
+    font-weight: 500;
+  }
+
+  .description-text {
+    color: white;
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 2;
+    width: 100%;
+  }
+
+  .link-item {
+    text-decoration: none;
+  }
+}

@@ -1,0 +1,225 @@
+@media screen and (max-width: 768px) {
+  .profile-main-container {
+    width: 100%;
+    padding: 10px;
+    /*border: 2px solid red;*/
+  }
+
+  .profile-bg-container-desktop-view {
+    display: none;
+  }
+
+  .profile-bg-container-mobile-view {
+    background-image: url('https://assets.ccbp.in/frontend/react-js/profile-bg.png');
+    background-size: cover;
+    border-radius: 10px;
+    height: 150px;
+    padding: 10px;
+    margin-top: 25px;
+  }
+
+  .profile-image {
+    height: 50px;
+  }
+
+  .profile-name {
+    font-size: 13px;
+    color: #4f46e5;
+    font-family: 'Roboto';
+  }
+
+  .profile-bio {
+    font-size: 13px;
+    color: #64748b;
+    font-family: 'Roboto';
+  }
+
+  .profile-loader-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 150px;
+  }
+
+  .profile-failureView-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 150px;
+  }
+  .profile-retry-button {
+    background-color: #6200ea;
+    color: white;
+    border-radius: 5px;
+    border: none;
+    outline: none;
+    height: 30px;
+    width: 80px;
+    margin-right: 20px;
+    cursor: pointer;
+  }
+
+  .hr-line {
+    margin-top: 20px;
+  }
+
+  .checkBox-input {
+    margin-right: 10px;
+  }
+
+  .radio-input {
+    margin-right: 10px;
+  }
+
+  .salary-range-list-container {
+    color: white;
+    list-style: none;
+    line-height: 2;
+    padding-left: 0px;
+  }
+
+  .salary-input-option {
+    margin-right: 10px;
+  }
+
+  .checkbox-input-option {
+    margin-right: 10px;
+  }
+
+  .search-input-container-mobile-view {
+    border: 2px solid #4f46e5;
+    width: 300px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    margin-left: 20px;
+  }
+
+  .search-input-field {
+    background-color: transparent;
+    width: 300px;
+    border: none;
+    outline: none;
+    color: white;
+    padding: 10px;
+  }
+
+  .search-button {
+    background-color: #4f46e5;
+    height: 40px;
+    border: none;
+    width: 70px;
+    color: white;
+    font-size: 18px;
+  }
+}
+
+@media screen and (min-width: 768px) {
+  .profile-bg-container-mobile-view {
+    display: none;
+  }
+
+  .search-input-container {
+    display: none;
+  }
+
+  .profile-main-container {
+    width: 330px;
+    padding: 10px;
+    /* border: 2px solid green; */
+    margin-right: 10px;
+  }
+
+  .profile-bg-container-desktop-view {
+    background-image: url('https://assets.ccbp.in/frontend/react-js/profile-bg.png');
+    background-size: cover;
+    border-radius: 20px;
+    height: 250px;
+    width: 300px;
+    padding: 20px;
+    margin-top: 20px;
+  }
+
+  .profile-image {
+    height: 80px;
+  }
+
+  .profile-name {
+    font-size: 20px;
+    color: #4f46e5;
+    font-family: 'Roboto';
+  }
+
+  .profile-bio {
+    font-size: 13px;
+    color: #64748b;
+    font-family: 'Roboto';
+    width: 220px;
+    line-height: 2;
+  }
+
+  .profile-loader-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 250px;
+    width: 300px;
+  }
+
+  .profile-failureView-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 250px;
+    width: 300px;
+  }
+
+  .profile-retry-button {
+    background-color: #6200ea;
+    color: white;
+    border-radius: 5px;
+    border: none;
+    outline: none;
+    height: 30px;
+    width: 80px;
+    margin-right: 20px;
+    cursor: pointer;
+  }
+
+  .emp-type-list-container {
+    padding-left: 0px;
+    list-style: none;
+    color: white;
+    line-height: 2;
+  }
+
+  .hr-line {
+    margin-top: 20px;
+  }
+
+  .salary-type-list-container {
+    padding-left: 0px;
+    list-style: none;
+    color: white;
+    line-height: 2;
+  }
+
+  .checkBox-input {
+    margin-right: 10px;
+  }
+
+  .radio-input {
+    margin-right: 10px;
+  }
+
+  .salary-range-list-container {
+    color: white;
+    list-style: none;
+    line-height: 2;
+    padding-left: 0px;
+  }
+
+  .search-input-container-mobile-view {
+    display: none;
+  }
+}

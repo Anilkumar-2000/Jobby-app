@@ -1,0 +1,170 @@
+.home-container {
+  background-color: black;
+  height: 100vh;
+}
+
+@media screen and (min-width: 768px) {
+  .home-page-mobile-view {
+    display: none;
+  }
+
+  .home-page-desktop-view {
+    background-image: url('https://assets.ccbp.in/frontend/react-js/home-lg-bg.png');
+    background-size: cover;
+    height: 100vh;
+  }
+
+  .nav-container {
+    background-color: #272727;
+    height: 70px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .nav-logo {
+    height: 40px;
+    margin-left: 20px;
+  }
+
+  .button {
+    background-color: transparent;
+    border: none;
+    outline: none;
+    color: #6200ea;
+    margin-left: 20px;
+    font-size: 17px;
+    text-decoration: none;
+  }
+
+  .logout-button {
+    background-color: #6200ea;
+    color: white;
+    border-radius: 5px;
+    border: none;
+    outline: none;
+    height: 30px;
+    width: 80px;
+    margin-right: 20px;
+    cursor: pointer;
+  }
+
+  .home-heading {
+    color: white;
+    font-size: 60px;
+    font-weight: 500;
+    width: 600px;
+    margin-left: 30px;
+  }
+
+  .home-description {
+    color: white;
+    font-size: 17px;
+    font-weight: 500;
+    width: 600px;
+    margin-left: 30px;
+  }
+
+  .fancy-button {
+    background-color: #6200ea;
+    color: white;
+    border-radius: 5px;
+    border: none;
+    outline: none;
+    height: 30px;
+    width: 80px;
+    margin-right: 20px;
+    margin-left: 30px;
+    cursor: pointer;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .home-page-desktop-view {
+    display: none;
+  }
+
+  .home-page-mobile-view {
+    background-image: url('https://assets.ccbp.in/frontend/react-js/home-sm-bg.png');
+    background-size: cover;
+    height: 100vh;
+  }
+
+  .nav-container {
+    background-color: #272727;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px;
+  }
+
+  .nav-logo {
+    height: 23px;
+  }
+
+  .nav-icons-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    width: 150px;
+  }
+
+  .home-icon {
+    color: white;
+    font-size: 23px;
+  }
+
+  .case-icon {
+    color: white;
+    font-size: 23px;
+  }
+
+  .logout-icon {
+    color: white;
+    font-size: 23px;
+  }
+
+  .button {
+    background-color: transparent;
+    outline: none;
+    border: none;
+    color: white;
+    transition: box-shadow 0.3s ease;
+    border-radius: 8px;
+  }
+
+  .button:hover {
+    box-shadow: 0 0 15px 5px #6200ea;
+    cursor: pointer;
+  }
+
+  .home-heading {
+    color: white;
+    padding-left: 10px;
+    padding-right: 10px;
+    font-size: 28px;
+  }
+
+  .home-description {
+    color: white;
+    padding-left: 10px;
+    padding-right: 10px;
+    font-family: 'Roboto';
+    font-size: 15px;
+    line-height: 2;
+  }
+
+  .find-jobs-button {
+    background-color: #6200ea;
+    color: white;
+    border-radius: 5px;
+    border: none;
+    outline: none;
+    height: 30px;
+    width: 80px;
+    margin-right: 20px;
+    margin-left: 10px;
+    cursor: pointer;
+  }
+}

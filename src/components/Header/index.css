@@ -1,0 +1,90 @@
+@media screen and (min-width: 768px) {
+  .nav-container-mobile-view {
+    display: none;
+  }
+
+  .nav-container-desktop-view {
+    background-color: #272727;
+    height: 70px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .nav-logo {
+    height: 40px;
+    margin-left: 20px;
+  }
+
+  .button {
+    background-color: transparent;
+    border: none;
+    outline: none;
+    color: #6200ea;
+    margin-left: 20px;
+    font-size: 17px;
+    text-decoration: none;
+  }
+
+  .logout-button {
+    background-color: #6200ea;
+    color: white;
+    border-radius: 5px;
+    border: none;
+    outline: none;
+    height: 30px;
+    width: 80px;
+    margin-right: 20px;
+    cursor: pointer;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .nav-container-desktop-view {
+    display: none;
+  }
+
+  .nav-container-mobile-view {
+    background-color: #272727;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px;
+  }
+
+  .nav-logo {
+    height: 23px;
+  }
+
+  .nav-icons-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    width: 150px;
+  }
+
+  .home-icon {
+    color: white;
+    font-size: 23px;
+  }
+
+  .case-icon {
+    color: white;
+    font-size: 23px;
+  }
+
+  .logout-icon {
+    color: white;
+    font-size: 23px;
+  }
+
+  .button {
+    background-color: transparent;
+    outline: none;
+    border: none;
+    color: white;
+    transition: box-shadow 0.3s ease;
+    border-radius: 8px;
+  }
+}
